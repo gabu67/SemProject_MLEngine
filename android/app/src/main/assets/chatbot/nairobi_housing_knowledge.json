@@ -1,0 +1,227 @@
+{
+  "version": "1.0.0",
+  "locale": "en-KE,sw-KE",
+  "sources": [
+    {
+      "id": "knbs-kphc-housing",
+      "title": "2019 KPHC Analytical Report on Housing Conditions and Amenities",
+      "publisher": "Kenya National Bureau of Statistics",
+      "url": "https://www.knbs.or.ke/reports/kenya-census-2019/",
+      "license": "Government publication; repository record identifies the census report collection as CC0 1.0",
+      "accessed": "2026-11-03",
+      "verified": true,
+      "verificationType": "official_primary"
+    },
+    {
+      "id": "lands-search",
+      "title": "Issuance of Search Certificate",
+      "publisher": "State Department for Lands",
+      "url": "https://lands.go.ke/issuance-search-certificate",
+      "license": "Publisher terms apply",
+      "accessed": "2026-11-03",
+      "verified": true,
+      "verificationType": "official_primary"
+    },
+    {
+      "id": "ardhisasa",
+      "title": "Ardhisasa land information services and FAQs",
+      "publisher": "Ministry of Lands and Physical Planning",
+      "url": "https://ardhisasa.lands.go.ke/home/faqs",
+      "license": "Publisher terms apply",
+      "accessed": "2026-11-03",
+      "verified": true,
+      "verificationType": "official_primary"
+    },
+    {
+      "id": "earb-register",
+      "title": "Gazettement list of registered estate agents and firms",
+      "publisher": "Estate Agents Registration Board",
+      "url": "https://estateagentsboard.or.ke/category/gazettement-list/",
+      "license": "Publisher terms apply",
+      "accessed": "2026-11-03",
+      "verified": true,
+      "verificationType": "official_primary"
+    },
+    {
+      "id": "rent-restriction-act",
+      "title": "Rent Restriction Act (Cap. 296)",
+      "publisher": "Kenya Law",
+      "url": "https://new.kenyalaw.org/akn/ke/act/1959/35/",
+      "license": "Official legal text",
+      "accessed": "2026-11-03",
+      "verified": true,
+      "verificationType": "official_primary"
+    },
+    {
+      "id": "data-protection-act",
+      "title": "Data Protection Act (Cap. 411C)",
+      "publisher": "Kenya Law",
+      "url": "https://new.kenyalaw.org/akn/ke/act/2019/24/",
+      "license": "Official legal text",
+      "accessed": "2026-11-03",
+      "verified": true,
+      "verificationType": "official_primary"
+    },
+    {
+      "id": "osm-kenya",
+      "title": "OpenStreetMap Kenya data",
+      "publisher": "OpenStreetMap contributors",
+      "url": "https://www.openstreetmap.org/export",
+      "license": "ODbL 1.0",
+      "accessed": "2026-11-03",
+      "verified": true,
+      "verificationType": "reviewed_open_data"
+    },
+    {
+      "id": "makao-demo",
+      "title": "Makao fictional offline listing inventory",
+      "publisher": "Makao",
+      "url": "app/src/main/java/ke/makao/app/data/model/DemoListings.kt",
+      "license": "Project-authored synthetic data",
+      "accessed": "2026-11-03",
+      "verified": true,
+      "verificationType": "reviewed_internal_synthetic"
+    }
+  ],
+  "articles": [
+    {
+      "id": "welcome",
+      "intent": "greeting",
+      "title": "What Makao Guide can do",
+      "body": "Habari! I can help you narrow a Nairobi-area home search, understand Makao listing checks, plan move-in costs, prepare for a viewing, verify an estate agent, review land due-diligence steps, and compare practical commute questions. I answer only from the bundled knowledge set and clearly label fictional demo listings.",
+      "keywords": ["hello", "habari", "help", "guide", "capabilities", "Nairobi housing"],
+      "sourceIds": ["knbs-kphc-housing"],
+      "suggestions": ["Find a home under 50k", "How do I avoid rental scams?", "What does verified mean?"]
+    },
+    {
+      "id": "search-home",
+      "intent": "find_home",
+      "title": "Start a Nairobi home search",
+      "body": "Start with your maximum monthly rent, maximum move-in cash, minimum bedrooms, and the places you travel to most. Then filter for verified listings and must-have services such as reliable water, security, parking, or internet. Compare total cost and commute instead of choosing by neighbourhood name alone; conditions can vary from one building and street to the next.",
+      "keywords": ["find home", "rent", "buy", "bedroom", "Kilimani", "Ruiru", "Nairobi", "reliable water", "parking"],
+      "sourceIds": ["knbs-kphc-housing", "osm-kenya"],
+      "suggestions": ["Plan my move-in budget", "Compare commute options", "Only verified homes"]
+    },
+    {
+      "id": "student-home",
+      "intent": "student_housing",
+      "title": "Choose student accommodation",
+      "body": "For student housing, confirm the real door-to-door trip to campus, evening transport options, internet terms, water reliability, electricity or backup arrangements, room occupancy, guest rules, security, laundry, and what the semester price includes. View the exact room—not only a sample room—and get payment, deposit, refund, and move-out terms in writing.",
+      "keywords": ["student", "hostel", "campus", "university", "semester", "wifi", "roommate", "Parklands", "Rongai"],
+      "sourceIds": ["knbs-kphc-housing", "osm-kenya"],
+      "suggestions": ["Student housing near campus", "How do I view safely?", "Plan my move-in budget"]
+    },
+    {
+      "id": "short-stay-checks",
+      "intent": "short_stay",
+      "title": "Check a short-stay property",
+      "body": "For a short stay, verify the exact unit, nightly total, cleaning or service charges, cancellation terms, check-in method, security, internet, power backup, and who will help if access fails. Do not move payment to an unverified channel simply because someone claims the room may sell out.",
+      "keywords": ["short stay", "furnished", "night", "serviced suite", "check in", "cancellation", "Westlands", "Kileleshwa"],
+      "sourceIds": ["earb-register"],
+      "suggestions": ["Short stay in Westlands", "How do I avoid rental scams?", "What does verified mean?"]
+    },
+    {
+      "id": "commercial-checks",
+      "intent": "commercial",
+      "title": "Compare commercial premises",
+      "body": "For an office or shop, compare the full occupancy cost: rent, deposit, service charge, parking, fit-out, utilities, signage permissions, operating-hour access, internet options, backup power, and taxes where applicable. Confirm the permitted use and obtain professional advice before signing a long or high-value commitment.",
+      "keywords": ["commercial", "office", "shop", "Upper Hill", "service charge", "fit out", "backup power", "business"],
+      "sourceIds": ["knbs-kphc-housing", "earb-register"],
+      "suggestions": ["Office in Upper Hill", "Plan my move-in budget", "How do I verify an agent?"],
+      "disclaimer": "Makao Guide provides general information, not legal, tax, valuation, or investment advice."
+    },
+    {
+      "id": "land-due-diligence",
+      "intent": "land_search",
+      "title": "Land purchase due diligence",
+      "body": "Before paying for land, identify the parcel precisely and use an official search to confirm the registered owner and interests such as charges, cautions, or restrictions. Match the seller's identity and authority, inspect the site and visible beacons, review the cadastral or survey material with a qualified professional, and use an independent advocate for the agreement and transfer. Ardhisasa supports land-information processes, but its own map is for general information and is not a legal survey.",
+      "keywords": ["land", "plot", "title deed", "official search", "encumbrance", "charge", "caution", "restriction", "survey", "beacons", "Ardhisasa"],
+      "sourceIds": ["lands-search", "ardhisasa"],
+      "suggestions": ["Plot for sale in Kitengela", "How do I verify an agent?", "How do I avoid scams?"],
+      "disclaimer": "Land transactions are high-value legal matters. Use the current registry process and independent Kenyan legal and survey professionals."
+    },
+    {
+      "id": "rental-fraud",
+      "intent": "rental_scam",
+      "title": "Slow down a suspicious payment",
+      "body": "Treat pressure to pay before viewing as a danger sign. Do not send a viewing fee, deposit, rent, M-Pesa PIN, OTP, or identity document to an unverified person. View the exact property, verify who controls it, compare the payment name with the written agreement, and obtain a receipt. If a Makao listing is inaccurate, duplicated, or suspicious, use the report action so it can be reviewed.",
+      "keywords": ["scam", "fraud", "deposit", "viewing fee", "M-Pesa", "PIN", "OTP", "rush", "fake agent", "report"],
+      "sourceIds": ["earb-register"],
+      "suggestions": ["How do I verify an agent?", "Give me a viewing checklist", "What does verified mean?"]
+    },
+    {
+      "id": "viewing-checklist",
+      "intent": "viewing_safety",
+      "title": "Safer property viewing",
+      "body": "Arrange a daylight viewing, tell someone where you are going, and take a trusted person when possible. Confirm the address and provider before travelling. At the property, inspect locks, water, toilets, drainage, electricity, phone signal, noise, access, shared areas, fire exits where relevant, and the exact fixtures included. Do not hand over cash or sensitive credentials during a rushed viewing.",
+      "keywords": ["viewing", "checklist", "daylight", "water", "electricity", "locks", "safety", "inspect", "report"],
+      "sourceIds": ["knbs-kphc-housing"],
+      "suggestions": ["How do I avoid rental scams?", "How do I verify an agent?", "Plan my move-in budget"]
+    },
+    {
+      "id": "agent-check",
+      "intent": "verify_agent",
+      "title": "Verify an estate agent and authority",
+      "body": "Ask an estate agent for their registration details and check the latest EARB gazettement or directory. Also verify their current authority to act for the specific owner or property; professional registration alone does not prove authority over a particular listing. Keep communications, agreements, and receipts, and avoid paying a personal account whose name does not match the documented transaction without a clear, verified explanation.",
+      "keywords": ["agent", "EARB", "registered", "gazette", "licensed", "authority", "landlord", "provider", "registration number"],
+      "sourceIds": ["earb-register"],
+      "suggestions": ["How do I avoid rental scams?", "Give me a viewing checklist", "What does verified mean?"]
+    },
+    {
+      "id": "tenancy-agreement",
+      "intent": "tenancy",
+      "title": "Put tenancy terms in writing",
+      "body": "Use a written agreement that identifies the parties and property and records rent, due date, deposit, service charges, utilities, repairs, notice, access, inventory, refund conditions, and dispute contacts. Keep signed copies and receipts. Kenya's rent rules depend on the premises and facts; the Rent Restriction Act has a limited statutory scope, so do not assume every residential dispute follows the same forum or rule.",
+      "keywords": ["tenancy", "lease", "agreement", "deposit refund", "rent increase", "notice", "eviction", "receipt", "tenant rights"],
+      "sourceIds": ["rent-restriction-act"],
+      "suggestions": ["Plan my move-in budget", "How do I avoid rental scams?", "Give me a viewing checklist"],
+      "disclaimer": "This is general information, not legal advice. For a dispute or threatened eviction, use a qualified Kenyan advocate or an appropriate legal-aid service."
+    },
+    {
+      "id": "move-in-cost",
+      "intent": "move_in_budget",
+      "title": "Plan the full move-in amount",
+      "body": "Budget for more than monthly rent. Ask for an itemised total covering deposit, first rent period, service charge, utilities or connection deposits, moving, basic furnishings, and any documented agency cost. Keep an emergency buffer and compare the refund conditions in writing. Makao's move-in budget tool can model the known costs, but confirm every figure with the provider before paying.",
+      "keywords": ["budget", "move in", "deposit", "first month", "service charge", "utilities", "moving cost", "affordability"],
+      "sourceIds": ["rent-restriction-act"],
+      "suggestions": ["Find a home under 50k", "How do I avoid rental scams?", "What should be in a tenancy agreement?"]
+    },
+    {
+      "id": "commute-check",
+      "intent": "commute",
+      "title": "Compare a real commute",
+      "body": "Compare door-to-door travel at the times you normally commute, not only map distance. Check the walk to a stage, transfers, typical wait, peak traffic, last dependable trip, rainy-day access, and the cost of alternatives. Map data can help identify roads and places, but route coverage and travel time change; test the journey before committing.",
+      "keywords": ["commute", "matatu", "traffic", "route", "stage", "campus", "work", "Thika Road", "Upper Hill", "Westlands"],
+      "sourceIds": ["osm-kenya"],
+      "suggestions": ["Find a home under 50k", "Student housing near campus", "Plan my move-in budget"]
+    },
+    {
+      "id": "verification-explained",
+      "intent": "listing_verification",
+      "title": "What Makao verification means",
+      "body": "Treat verification as evidence about named checks, not a guarantee of every future condition. Review which identity, authority, location, photo, price, and availability checks passed and when availability was last confirmed. A demo label means the listing is fictional offline inventory for exploring the app; it is never live stock. Re-check important facts at viewing and before payment.",
+      "keywords": ["verified", "badge", "identity", "authority", "photos", "price", "availability", "demo", "live listing"],
+      "sourceIds": ["makao-demo"],
+      "suggestions": ["Only verified homes", "Give me a viewing checklist", "How do I avoid rental scams?"]
+    },
+    {
+      "id": "privacy-explained",
+      "intent": "privacy",
+      "title": "Use housing data carefully",
+      "body": "Do not put passwords, OTPs, M-Pesa PINs, identity-document images, or unnecessary sensitive details in chat. Production analytics or model-improvement data should be opt-in, de-identified, access-controlled, time-limited, and documented. If matching or profiling could significantly affect a person, provide a meaningful explanation and a route to human review rather than relying only on an automated score.",
+      "keywords": ["privacy", "personal data", "chat history", "delete", "export", "profiling", "automated decision", "roommate"],
+      "sourceIds": ["data-protection-act"],
+      "suggestions": ["What does verified mean?", "How do I avoid rental scams?", "What can you help me with?"],
+      "disclaimer": "The current Android prototype processes chatbot questions locally and does not send them to a model service."
+    },
+    {
+      "id": "general",
+      "intent": "general_guidance",
+      "title": "A practical Nairobi housing plan",
+      "body": "A good house hunt starts with four things: a monthly limit, a total move-in limit, the trips you make most, and a verification checklist. Search broadly, shortlist comparable homes, view the exact property, verify the provider and documents, put terms in writing, and only then pay through a traceable channel. Ask me about any one of those steps.",
+      "keywords": ["housing advice", "Nairobi", "house hunt", "start", "renting", "home", "guide"],
+      "sourceIds": ["knbs-kphc-housing"],
+      "suggestions": ["Find a home under 50k", "Plan my move-in budget", "How do I avoid rental scams?"]
+    }
+  ]
+}

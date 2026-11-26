@@ -1,0 +1,30 @@
+{
+  "version": "1.0.0",
+  "rules": [
+    {
+      "tone": "FRUSTRATED",
+      "phrases": ["frustrated", "annoyed", "fed up", "tired of", "wasting my time", "nimechoka", "nakasirika"],
+      "acknowledgement": "Housing searches can get frustrating. Let’s narrow down the next step."
+    },
+    {
+      "tone": "ANXIOUS",
+      "phrases": ["worried", "afraid", "scared", "anxious", "nervous", "feel unsafe", "naogopa", "nina wasiwasi", "sijisikii salama"],
+      "acknowledgement": "That sounds worrying. Let’s go through what you can check before taking the next step."
+    },
+    {
+      "tone": "URGENT",
+      "phrases": ["urgent", "as soon as possible", "asap", "immediately", "move today", "move tomorrow", "move this week", "haraka"],
+      "acknowledgement": "You’re on a tight timeline. Let’s focus on what you can check first."
+    },
+    {
+      "tone": "EXCITED",
+      "phrases": ["excited", "love this", "great news", "can't wait", "nimefurahi"],
+      "acknowledgement": "That’s exciting. Let’s look at what to check before you decide."
+    },
+    {
+      "tone": "CONFUSED",
+      "phrases": ["confused", "don't understand", "not sure", "sielewi", "nifafanulie"],
+      "acknowledgement": "That’s understandable. Here’s a way to make it clearer."
+    }
+  ]
+}

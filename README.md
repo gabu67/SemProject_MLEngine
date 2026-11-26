@@ -51,6 +51,26 @@ That last figure is the finding that matters for the project. The literature rev
 
 Open it in Google Colab and run all cells. The dataset is read straight from the date-pinned Inside Airbnb URL, so no upload or Kaggle account is needed. The only dependencies are `numpy` and `pandas`, both pre-installed in Colab.
 
+## Deliverable 3 — Model Implementation & Validation
+
+[`Multinomial_Naive_Bayes_Final.ipynb`](Multinomial_Naive_Bayes_Final.ipynb)
+
+This deliverable implements and validates the Makao chatbot's Multinomial Naive
+Bayes intent classifier, BM25 article retriever, and tone-rule smoke test. It also
+contains the EDA and data-quality checks used to support the implementation.
+
+### Deliverable separation
+
+- **Deliverable 1:** [`Nairobi_Airbnb_Listings_Exploration.ipynb`](Nairobi_Airbnb_Listings_Exploration.ipynb)
+  contains dataset identification and exploration.
+- **Deliverable 3:** [`Multinomial_Naive_Bayes_Final.ipynb`](Multinomial_Naive_Bayes_Final.ipynb)
+  contains model training, evaluation, retrieval, and validation.
+
+The Android chatbot fixtures used by the Deliverable 3 notebook are in
+[`android/app/src/main/assets/chatbot/`](android/app/src/main/assets/chatbot/).
+The Deliverable 3 demonstration recording is
+[`Screen Recording 2026-11-26 200414.mp4`](Screen%20Recording%202026-11-26%20200414.mp4).
+
 ## Data source and licence
 
 Data from [Inside Airbnb](http://insideairbnb.com/), used under its public non-commercial data terms, for academic coursework.

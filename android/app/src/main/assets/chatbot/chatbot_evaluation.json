@@ -1,0 +1,20 @@
+{
+  "version": "1.0.0",
+  "description": "Project-authored hold-out prompts for offline intent and answer evaluation. These prompts are not included in chatbot_intents.json.",
+  "cases": [
+    {"query": "Natafuta 2 bedroom Ruiru budget 50k", "expectedIntent": "find_home", "expectedSignals": ["Ruiru", "KSh"]},
+    {"query": "Show me a hostel that is practical for campus", "expectedIntent": "student_housing", "expectedSignals": ["campus", "student"]},
+    {"query": "I only need a furnished place for this weekend", "expectedIntent": "short_stay", "expectedSignals": ["short", "stay"]},
+    {"query": "We need a small office with generator backup", "expectedIntent": "commercial", "expectedSignals": ["office", "cost"]},
+    {"query": "How can I know whether this title has a caution?", "expectedIntent": "land_search", "expectedSignals": ["official search", "caution"]},
+    {"query": "The landlord says I must pay before seeing it", "expectedIntent": "rental_scam", "expectedSignals": ["before viewing", "verify"]},
+    {"query": "Give me things to inspect when I visit the flat", "expectedIntent": "viewing_safety", "expectedSignals": ["water", "locks"]},
+    {"query": "Can I check if this broker is licensed?", "expectedIntent": "verify_agent", "expectedSignals": ["EARB", "authority"]},
+    {"query": "What clauses should my lease include?", "expectedIntent": "tenancy", "expectedSignals": ["written agreement", "deposit"]},
+    {"query": "Work out all the cash I need before moving", "expectedIntent": "move_in_budget", "expectedSignals": ["deposit", "first rent"]},
+    {"query": "I work in Upper Hill; how should I compare travel?", "expectedIntent": "commute", "expectedSignals": ["door-to-door", "peak"]},
+    {"query": "Does the green tick guarantee the house?", "expectedIntent": "listing_verification", "expectedSignals": ["checks", "guarantee"]},
+    {"query": "Will my roommate preferences be used to profile me?", "expectedIntent": "privacy", "expectedSignals": ["automated", "human review"]},
+    {"query": "I am moving to Nairobi and do not know where to begin", "expectedIntent": "general_guidance", "expectedSignals": ["monthly limit", "verification"]}
+  ]
+}

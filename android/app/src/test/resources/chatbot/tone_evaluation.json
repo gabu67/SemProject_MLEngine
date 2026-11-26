@@ -1,0 +1,18 @@
+[
+  {"query":"I am frustrated. Find me a 3 bedroom in Ruiru under 50k.","expectedTone":"FRUSTRATED"},
+  {"query":"Nimechoka kutafuta nyumba Ruiru.","expectedTone":"FRUSTRATED"},
+  {"query":"I am worried this agent is a scam and I feel unsafe.","expectedTone":"ANXIOUS"},
+  {"query":"Naogopa kutuma deposit kabla ya viewing.","expectedTone":"ANXIOUS"},
+  {"query":"I need to move tomorrow and want to check the costs.","expectedTone":"URGENT"},
+  {"query":"Nahitaji nyumba haraka.","expectedTone":"URGENT"},
+  {"query":"I can’t wait to see the place.","expectedTone":"EXCITED"},
+  {"query":"Nimefurahi kupata nyumba.","expectedTone":"EXCITED"},
+  {"query":"I don’t understand how the deposit works.","expectedTone":"CONFUSED"},
+  {"query":"Sielewi gharama ya kuhamia.","expectedTone":"CONFUSED"},
+  {"query":"How do I avoid a rental scam?","expectedTone":"NEUTRAL"},
+  {"query":"I’m not worried about the location.","expectedTone":"NEUTRAL"},
+  {"query":"Can I book a viewing today?","expectedTone":"NEUTRAL"},
+  {"query":"Where is the Harakamart pickup spot?","expectedTone":"NEUTRAL"},
+  {"query":"I lost the link to the listing.","expectedTone":"NEUTRAL"},
+  {"query":"I’m worried and excited about the move.","expectedTone":"NEUTRAL"}
+]

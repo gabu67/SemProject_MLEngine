@@ -1,0 +1,111 @@
+{
+  "version": "1.0.0",
+  "locale": "en-KE,sw-KE",
+  "intents": [
+    {
+      "name": "greeting",
+      "description": "Greetings and requests to learn what the assistant can do.",
+      "examples": [
+        "hello", "hi Makao", "habari", "niaje", "good morning", "what can you help me with", "who are you", "help me find a place"
+      ]
+    },
+    {
+      "name": "find_home",
+      "description": "Search for a rental or sale home using price, bedrooms, location, or amenities.",
+      "examples": [
+        "find me a house in Nairobi", "I need a two bedroom under 50000", "natafuta nyumba ya kupanga", "show verified rentals in Kilimani", "home in Ruiru below 45k", "nataka bedsitter Nairobi", "I want to buy an apartment", "search houses with reliable water"
+      ]
+    },
+    {
+      "name": "student_housing",
+      "description": "Student residences, hostels, campus commute, and student move-in questions.",
+      "examples": [
+        "student housing near campus", "hostel karibu na university", "natafuta bedsitter ya student", "rooms near UON Parklands", "student residence in Rongai", "which hostel has wifi", "affordable campus accommodation", "roommate friendly student home"
+      ]
+    },
+    {
+      "name": "short_stay",
+      "description": "Short-stay, furnished, nightly, or serviced accommodation.",
+      "examples": [
+        "short stay in Westlands", "furnished apartment for three nights", "serviced suite Nairobi", "place to stay tonight", "airbnb alternative in Kileleshwa", "nightly apartment with wifi", "temporary furnished home", "show short stay places"
+      ]
+    },
+    {
+      "name": "commercial",
+      "description": "Office, shop, and commercial property search.",
+      "examples": [
+        "office in Upper Hill", "commercial space to rent", "shop for my business", "fitted office with backup power", "workspace in Nairobi", "rent a small office", "business premises", "show commercial listings"
+      ]
+    },
+    {
+      "name": "land_search",
+      "description": "Land and plot search or land transaction due diligence.",
+      "examples": [
+        "plot for sale in Kitengela", "how do I verify a title deed", "land search on Ardhisasa", "buying land near Nairobi", "check parcel ownership", "what is an official search", "survey plan and beacons", "due diligence before buying a plot"
+      ]
+    },
+    {
+      "name": "rental_scam",
+      "description": "Suspicious listings, rushed payments, fake providers, or fraud prevention.",
+      "examples": [
+        "is this rental a scam", "agent wants deposit before viewing", "how do I avoid rental fraud", "ameomba viewing fee", "they are rushing me to pay", "fake landlord", "should I send M-Pesa deposit", "listing looks suspicious"
+      ]
+    },
+    {
+      "name": "viewing_safety",
+      "description": "Personal safety and verification before or during a property viewing.",
+      "examples": [
+        "how do I view safely", "what should I check at a viewing", "viewing checklist", "is it safe to go alone", "inspect water and electricity", "property viewing tips", "what documents should I ask for", "how do I report a bad listing"
+      ]
+    },
+    {
+      "name": "verify_agent",
+      "description": "Checking an estate agent, landlord authority, or provider identity.",
+      "examples": [
+        "is this agent registered", "check EARB agent", "how do I verify an estate agent", "agent registration number", "licensed property agent Kenya", "confirm landlord identity", "provider says they own the house", "who is allowed to rent this property"
+      ]
+    },
+    {
+      "name": "tenancy",
+      "description": "Tenancy agreements, deposits, notices, rent disputes, and legal guidance.",
+      "examples": [
+        "do I need a tenancy agreement", "landlord will not return my deposit", "rent increase notice", "tenant rights Kenya", "what should be in my lease", "naweza pata receipt ya rent", "landlord wants to evict me", "where do I get legal help"
+      ]
+    },
+    {
+      "name": "move_in_budget",
+      "description": "Up-front costs, deposits, monthly affordability, and moving budget.",
+      "examples": [
+        "how much do I need to move in", "calculate deposit and first month rent", "my budget is 40000", "upfront rental costs", "can I afford this apartment", "moving cost planner", "service charge and deposit", "plan my housing budget"
+      ]
+    },
+    {
+      "name": "commute",
+      "description": "Commute comparison and access to work, campus, or transport.",
+      "examples": [
+        "how long is the commute", "place near my office in Westlands", "matatu route to campus", "compare Rongai and Ruiru commute", "home near Thika Road", "transport to Upper Hill", "test rush hour travel", "which area is near work"
+      ]
+    },
+    {
+      "name": "listing_verification",
+      "description": "Understanding Makao verification, availability, photos, and listing status.",
+      "examples": [
+        "what does verified mean", "how does Makao check listings", "is availability confirmed", "why is this a demo listing", "are the photos verified", "what checks passed", "can I trust the verified badge", "live versus demo listing"
+      ]
+    },
+    {
+      "name": "privacy",
+      "description": "Personal data, chat data, matching, and automated decision transparency.",
+      "examples": [
+        "does the chatbot save my messages", "how is my data used", "delete my chat data", "is matching automated", "privacy of roommate preferences", "do not profile me", "what personal information is collected", "export my data"
+      ]
+    },
+    {
+      "name": "general_guidance",
+      "description": "Housing questions outside a more specific supported intent.",
+      "examples": [
+        "I need housing advice", "where should I start", "tell me about renting in Nairobi", "help with my house hunt", "what should I consider", "I am moving to Nairobi", "guide me through Makao", "housing information"
+      ]
+    }
+  ]
+}
