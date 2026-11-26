@@ -68,8 +68,6 @@ contains the EDA and data-quality checks used to support the implementation.
 
 The Android chatbot fixtures used by the Deliverable 3 notebook are in
 [`android/app/src/main/assets/chatbot/`](android/app/src/main/assets/chatbot/).
-The Deliverable 3 demonstration recording is
-[`Screen Recording 2026-11-26 200414.mp4`](Screen%20Recording%202026-11-26%20200414.mp4).
 
 ## Data source and licence
 
